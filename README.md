@@ -1,16 +1,135 @@
-# React + Vite
+# 🌦️ Weather Forecasting Application
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A responsive React.js weather application that provides real-time weather information for any city using the OpenWeather API. The application features a clean user interface built with Material-UI and leverages React Hooks for efficient state management.
 
-Currently, two official plugins are available:
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
 
-## React Compiler
+## ✨ Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- 🌍 Search weather by city name
+- 🌡️ Real-time temperature updates
+- 💧 Humidity information
+- 🌬️ Wind speed display
+- ☁️ Weather condition and description
+- 🌅 Responsive Material-UI interface
+- ⚡ Fast API data fetching
+- 📱 Mobile-friendly design
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🛠️ Tech Stack
+
+### Frontend
+- React.js
+- JavaScript (ES6+)
+- Material-UI (MUI)
+- HTML5
+- CSS3
+
+### API
+- OpenWeather API
+
+### React Concepts
+- Functional Components
+- React Hooks (`useState`, `useEffect`)
+- Fetch API
+- Conditional Rendering
+
+---
+
+## 📁 Project Structure
+
+```
+weather-app/
+│── src/
+│   ├── components/
+│   ├── App.js
+│   ├── SearchBox.js
+│   ├── InfoBox.js
+│   ├── WeatherCard.js
+│   └── index.js
+│── public/
+│── package.json
+```
+
+---
+
+## ⚙️ Installation
+
+### Clone the Repository
+
+```bash
+git clone https://github.com/your-username/weather-app.git
+```
+
+### Navigate to the Project
+
+```bash
+cd weather-app
+```
+
+### Install Dependencies
+
+```bash
+npm install
+```
+
+### Create a `.env` File
+
+```env
+REACT_APP_OPENWEATHER_API_KEY=your_api_key
+```
+
+### Start the Development Server
+
+```bash
+npm start
+```
+
+Visit:
+
+```
+http://localhost:3000
+```
+
+---
+
+## 📸 Screenshots
+
+Add screenshots of:
+
+- Home Page
+- City Search
+- Weather Details
+- Responsive Mobile View
+
+---
+
+## 📚 Learning Outcomes
+
+- Building Single Page Applications with React
+- Working with REST APIs
+- State Management using React Hooks
+- Material-UI Components
+- Handling User Input
+- Conditional Rendering
+- Responsive UI Design
+- Environment Variables in React
+
+---
+
+## 👨‍💻 Author
+
+**Prajwal Ajit Rajput**
+
+📧 Email: prajwalrajput05@gmail.com
+
+🔗 LinkedIn: https://linkedin.com/in/prajwalrajput05
+
+💻 GitHub: https://github.com/prajwalrajput
+
+---
+
+## 📄 License
+
+This project is developed for learning and educational purposes.
